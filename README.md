@@ -1,5 +1,7 @@
 # Small agent skills
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I keep two independent skills here. Each is a single Markdown file. I run the installation commands below from the root of a fresh copy. The copy commands ask before replacing an existing instruction file.
 
 ## Desktop archive
